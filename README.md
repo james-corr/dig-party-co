@@ -1,5 +1,5 @@
 ---
-Date last edited: 08_12_26
+Date last edited: 08_13_26
 Date created: 08_11_26
 ---
 
@@ -150,9 +150,6 @@ closing CTA on the home page.
 Two of these show children who don't exist at a party that never happened. That's a stronger
 claim than an empty trailer, and it was an explicit call rather than a default. Worth knowing
 if the copy or the claims ever get scrutinised.
-
-One visible artifact: the "DO NOT ENTER" sign inside the trailer renders as garbled text in
-several images. Small at display size, but it's there.
 
 Replacing all of these with photographs of a real setup is the single highest-leverage
 improvement available before spending on ads.
