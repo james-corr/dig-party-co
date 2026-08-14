@@ -52,6 +52,7 @@ account (form endpoint), create a Meta Pixel. See `README.md`.
 | Setup + deploy steps | `README.md` |
 | Site source | `site/` |
 | Plan & success thresholds | `plans/08_11_26_landing-site-demand-test_plan.md` |
+| Facebook ads 30-day test plan | `plans/08_13_26_facebook-ads-30-day-test_plan.md` |
 | Market research | `go_no_go_validation_construction_site_party_trailer_08_07_26.md` |
 | Lead reply templates | `templates/lead-reply-emails.md` |
 | Trailer concept renders (AI-generated) | `imagery/`, converted to WebP in `site/assets/` |
