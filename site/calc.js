@@ -83,15 +83,34 @@
 
   render();
 
-  /* ---- Tell Meta a real lead happened, with the price attached ---- */
-  form.addEventListener('submit', function () {
-    if (typeof window.fbq === 'function') {
-      var pkg = selected();
-      window.fbq('track', 'Lead', {
-        value: pkg ? Number(pkg.dataset.price) : 0,
-        currency: 'USD',
-        content_name: pkg ? NAMES[pkg.value] : ''
-      });
-    }
+  /* ---- Submit via fetch, not a plain POST ----
+     Formspree's free tier ignores _next/redirect settings (paid-plan-only) and always
+     lands the visitor on formspree.io's own thank-you page. Submitting with fetch lets us
+     redirect to our own thanks.html ourselves once Formspree confirms success — a relative
+     link, so it keeps working after the domain changes with no code edit needed. The Meta
+     Lead event fires from thanks.html itself (on load), not here, so a failed submission
+     never gets counted as a lead. */
+  var submitBtn = document.getElementById('submitBtn');
+  var errorMsg  = document.getElementById('formError');
+
+  form.addEventListener('submit', function (evt) {
+    evt.preventDefault();
+    if (errorMsg) errorMsg.style.display = 'none';
+    if (submitBtn) submitBtn.disabled = true;
+
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function (res) {
+      if (res.ok) {
+        window.location.href = 'thanks.html';
+      } else {
+        throw new Error('Formspree error');
+      }
+    }).catch(function () {
+      if (submitBtn) submitBtn.disabled = false;
+      if (errorMsg) errorMsg.style.display = '';
+    });
   });
 })();

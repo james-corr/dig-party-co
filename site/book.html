@@ -38,8 +38,6 @@
     <!-- ============ FORM ============ -->
     <div class="form-card">
       <form id="bookingForm" action="https://formspree.io/f/mdendeyb" method="POST">
-        <!-- Update to https://digpartyco.com/thanks.html once the domain is live -->
-        <input type="hidden" name="_next" value="https://dig-party-co.vercel.app/thanks.html">
         <input type="hidden" name="_subject" value="🚧 New Dig Party date request">
         <!-- honeypot -->
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
@@ -187,9 +185,12 @@
           <label style="font-weight:500">No payment is taken on this form and your date isn't booked yet. We'll check the calendar and reply within 24 hours to confirm whether we can cover your date.</label>
         </div>
 
-        <button type="submit" class="btn btn-lg" style="width:100%">
+        <button type="submit" class="btn btn-lg" style="width:100%" id="submitBtn">
           Check my date — <span id="btnTotal">$700</span>
         </button>
+        <p class="form-foot" id="formError" role="alert" style="display:none;color:#c0392b">
+          Something went wrong sending that — please try again, or email us directly.
+        </p>
         <p class="form-foot">We'll only ever use your details to talk to you about your party.</p>
       </form>
     </div>
