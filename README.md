@@ -1,5 +1,5 @@
 ---
-Date last edited: 08_12_26
+Date last edited: 08_13_26
 Date created: 08_11_26
 ---
 
@@ -29,12 +29,12 @@ plans/
 └── 08_11_26_landing-site-demand-test_plan.md
 ```
 
-## Before it goes live — 3 things only you can do
+## Before it goes live — 2 things only you can do
 
-### 1. Register the domain (~$12/yr)
-`digpartyco.com` was available as of 08/11/26. Cloudflare Registrar or Namecheap.
+Domain registration is deferred for now — the site runs on the Vercel-issued URL below until
+a real domain is added.
 
-### 2. Create a Formspree account (free, 5 min, no card)
+### 1. Create a Formspree account (free, 5 min, no card)
 1. Sign up at [formspree.io](https://formspree.io), create a new form.
 2. Copy the endpoint — it looks like `https://formspree.io/f/xyzabcde`.
 3. In `site/book.html`, replace `YOUR_FORM_ID`:
@@ -43,24 +43,30 @@ plans/
    ```
    Free tier is 50 submissions/month, which is well above the green-light threshold.
 
-### 3. Create a Meta Pixel
+### 2. Create a Meta Pixel
 1. Meta Events Manager → create a pixel → copy the ID (a long number).
 2. Replace `YOUR_PIXEL_ID` in **all three** HTML files (it appears once per page).
 
-Without step 3 the site still works — you just can't measure cost per lead, which is the
+Without step 2 the site still works — you just can't measure cost per lead, which is the
 number the whole test turns on.
 
 ## Deploy
 
+**Live now:** https://dig-party-co.vercel.app — deployed via the Vercel CLI to the
+`james-corrs-projects/dig-party-co` project. Source is at
+[github.com/james-corr/dig-party-co](https://github.com/james-corr/dig-party-co) (public).
+
+To ship a change:
+
 ```bash
-npm i -g vercel        # once
 cd site
 vercel                 # preview URL
-vercel --prod          # live
+vercel --prod          # live at dig-party-co.vercel.app
 ```
 
-Then in the Vercel dashboard: **Settings → Domains → add `digpartyco.com`** and follow the
-DNS instructions. Also flip on **Analytics** (free) while you're in there.
+When the real domain is registered, add it in the Vercel dashboard: **Settings → Domains →
+add `digpartyco.com`** and follow the DNS instructions. Also flip on **Analytics** (free)
+while you're in there.
 
 ## Run it locally
 

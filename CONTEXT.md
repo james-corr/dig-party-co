@@ -15,14 +15,16 @@ You are helping James evaluate a business opprotunity -- a rental business for a
 - **But every lead gets a real reply within 24 hours.** Templates in `templates/lead-reply-emails.md`. Someone may be planning a kid's birthday around the answer — a lead that never hears back is the one outcome this test must not produce.
 - No fabricated social proof. No invented testimonials, review counts, or years in business. Forward-looking claims about the service are fine; a fake track record is not.
 
-## Current state (08/12/26)
+## Current state (08/13/26)
 
 **Brand:** Dig Party Co. — `digpartyco.com` (available as of 08/11/26, not yet registered).
 Deliberately non-geographic: Delaware is market one, PA market two, NJ after.
 
-**Site:** built and verified locally, **not yet deployed**. Three pages in `site/`:
-`index.html` (landing) → `book.html` (form + live price calculator) → `thanks.html` (conversion).
-Plain HTML/CSS/JS, no build step, targets Vercel free tier.
+**Site:** built, deployed, and live at **https://dig-party-co.vercel.app** (no custom domain
+yet — that's still on James). Repo: **https://github.com/james-corr/dig-party-co** (public).
+Three pages in `site/`: `index.html` (landing) → `book.html` (form + live price calculator) →
+`thanks.html` (conversion). Plain HTML/CSS/JS, no build step, deployed via the Vercel CLI
+(`vercel --prod` from `site/`) to the `james-corrs-projects/dig-party-co` project.
 
 **Pricing under test (as of 08/12/26):** $700 / 2 hrs · $800 / 3 hrs (featured) · $900 all day
 (up to 10 hrs). Rate card is $300/hr for the first two hours (minimum) + a flat $100 delivery
@@ -42,8 +44,9 @@ and a 10×10 tent**.
 **No host stays for the party** — we set up, walk the customer through it, leave, and come back to
 tear down. Site copy reflects this; do not reintroduce "host included" language.
 
-**Blocked on three things only James can do** — register the domain, create a Formspree
-account (form endpoint), create a Meta Pixel. See `README.md`.
+**Blocked on two things only James can do** — create a Formspree account (form endpoint,
+`book.html` still points at the `YOUR_FORM_ID` placeholder), create a Meta Pixel. Domain
+registration is deferred by choice (site runs on the `.vercel.app` URL for now). See `README.md`.
 
 ## Where things live
 
