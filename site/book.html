@@ -37,9 +37,7 @@
   <div class="form-layout">
     <!-- ============ FORM ============ -->
     <div class="form-card">
-      <!-- Replace YOUR_FORM_ID with your Formspree endpoint -->
-      <form id="bookingForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <input type="hidden" name="_next" value="https://digpartyco.com/thanks.html">
+      <form id="bookingForm" action="https://formspree.io/f/mdendeyb" method="POST">
         <input type="hidden" name="_subject" value="🚧 New Dig Party date request">
         <!-- honeypot -->
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
@@ -75,24 +73,6 @@
               </select>
             </div>
             <div class="field">
-              <label for="kids">How many kids?</label>
-              <select id="kids" name="kids" required>
-                <option value="">Choose…</option>
-                <option>Under 8</option>
-                <option>8–12</option>
-                <option>13–20</option>
-                <option>More than 20</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="row2">
-            <div class="field">
-              <label for="zip">Party ZIP code</label>
-              <input type="text" id="zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="19806" required>
-              <p class="hint">The $100 delivery &amp; cleaning fee is already included in the prices below for addresses within 25 miles of Wilmington.</p>
-            </div>
-            <div class="field">
               <label for="surface">Where would we set up?</label>
               <select id="surface" name="surface" required>
                 <option value="">Choose…</option>
@@ -103,6 +83,12 @@
                 <option>Not sure yet</option>
               </select>
             </div>
+          </div>
+
+          <div class="field">
+            <label for="zip">Party ZIP code</label>
+            <input type="text" id="zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="19806" required>
+            <p class="hint">The $100 delivery &amp; cleaning fee is already included in the prices below for addresses within 25 miles of Wilmington.</p>
           </div>
         </fieldset>
 
@@ -157,8 +143,8 @@
               <input type="email" id="email" name="email" autocomplete="email" required>
             </div>
             <div class="field">
-              <label for="phone">Phone</label>
-              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(302) 555-0143" required>
+              <label for="phone">Phone <span class="opt">(optional)</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(302) 555-0143">
               <p class="hint">Fastest way to confirm a date.</p>
             </div>
           </div>
@@ -187,9 +173,12 @@
           <label style="font-weight:500">No payment is taken on this form and your date isn't booked yet. We'll check the calendar and reply within 24 hours to confirm whether we can cover your date.</label>
         </div>
 
-        <button type="submit" class="btn btn-lg" style="width:100%">
+        <button type="submit" class="btn btn-lg" style="width:100%" id="submitBtn">
           Check my date — <span id="btnTotal">$700</span>
         </button>
+        <p class="form-foot" id="formError" role="alert" style="display:none;color:#c0392b">
+          Something went wrong sending that — please try again, or email us directly.
+        </p>
         <p class="form-foot">We'll only ever use your details to talk to you about your party.</p>
       </form>
     </div>
