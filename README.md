@@ -1,5 +1,5 @@
 ---
-Date last edited: 08_13_26
+Date last edited: 09_10_26
 Date created: 08_11_26
 ---
 
@@ -110,7 +110,7 @@ of truth for anything the visitor is actually quoted — but the two must be kep
 
 Set the bar before spending. Anchored to the Stage 1 threshold in the validation doc:
 
-- **Spend:** $300–500 on Meta over 2–3 weeks, parents of 3–8 year olds, 25 mi around Wilmington.
+- **Spend:** $300–500 on Meta over 2–3 weeks, parents of 3–10 year olds, 25 mi around Wilmington.
 - **Green light:** ≥15 *serious* leads per $500 (≈$33/lead) → build the trailer.
 - **Ambiguous:** 5–15 → retest with better photos or a different price.
 - **Red light:** <5 → no-go, don't buy the trailer.

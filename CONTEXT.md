@@ -55,22 +55,46 @@ Formspree + Meta Pixel (James only), ads not yet running. Alongside it, planning
 real launch would cost and require** has begun. This is contingency work for *if* the test
 passes; it does not change the "faking it" rules above.
 
-- **Startup cost sheet** — `plans/09_05_26_startup_cost_estimates` (plain text) + a styled
-  `.html` render. Three scenarios: **~$11.3k lean / ~$18.1k base / ~$27.1k comfortable** to be
-  booking-ready, ~$4.8–6.3k/yr fixed after launch, break-even ≈ **36 parties** (about one per
-  weekend across a Mar–Nov season). **Excludes a tow vehicle** — the biggest single unknown
-  ($25–45k used if James doesn't already own one rated for a ~7,000-lb loaded trailer).
-- **Three decisions the sheet flags before it becomes a shareable PDF:** (1) add or drop the
-  tow-vehicle line; (2) sand grade — bulk (~$400, usually crystalline silica) vs. bagged
-  (~$1.2k) vs. certified silica-free ($2.5k+); a kids-in-it-with-a-fan safety call, and a
-  marketing differentiator; (3) insurance is an **estimate, not a quote, and a go/no-go
-  trigger** — if real quotes exceed ~$3,500/yr or carriers refuse the amusement/party-rental
-  class, the plan changes (e.g. drop motorized ride-ons for manual diggers). Highest-value
-  phone call to make before spending anything.
-- **`biz_docs/`** is the home for the business/legal groundwork — `insurance_specs_09_10_26`,
-  `liablity_waiver_draft_09_10_26`, `order_of_operations_09_10_26`. **These three files were
-  created 09/10/26 but are currently empty** — content still to be added, then synthesized
-  into this file.
+**Startup cost sheet** — `plans/09_05_26_startup_cost_estimates` (plain text) + a styled
+`.html` render. Three scenarios: **~$11.3k lean / ~$18.1k base / ~$27.1k comfortable** to be
+booking-ready, ~$4.8–6.3k/yr fixed after launch, break-even ≈ **36 parties** (about one per
+weekend across a Mar–Nov season). **Excludes a tow vehicle.**
+
+**`biz_docs/`** — insurance requirements, a liability waiver, and a Delaware formation
+sequence, drafted 09/10/26:
+
+- `order_of_operations_09_10_26` — the sequence to actually stand this up: (1) form the DE
+  LLC (needs a registered agent), (2) get an EIN, (3) open a business bank account, (4) **buy
+  the tow truck under the LLC** — dealers will likely want James to personally co-sign since
+  the LLC is new, but registration stays in the LLC's name — (5) bind commercial insurance
+  before the first tow. This answers the cost sheet's open "does James have a tow vehicle?"
+  question: the plan assumes *buying* one, not that he already owns one — so that $25–45k is
+  real and still unbudgeted anywhere.
+- `insurance_specs_09_10_26` — the coverage to shop for: CGL $1M occurrence / $2M aggregate
+  with explicit "mobile interactive entertainment" coverage and no exclusion for loose media
+  (sand) or toy tools; commercial auto covering the tow vehicle + trailer; Inland Marine,
+  **$15,000**, for the interior build-out and toys; participant medical payments, $5k–$10k per
+  person; unlimited blanket Additional Insured COIs for venues/schools. Includes a ready-to-send
+  broker outreach template. No price yet — the cost sheet's $1,800–$2,500 estimate is still a
+  placeholder until real quotes land, and its **$3,500/yr go/no-go trigger still applies.**
+- `liablity_waiver_draft_09_10_26` — a full waiver/release for DigPartyCo LLC (DE governing
+  law): assumption of risk, release + covenant not to sue, indemnification, medical consent.
+  Confirms the **unstaffed, drop-off model** already in this file's rules, and adds two
+  operational specifics not documented anywhere else: a hard cap of **10 children inside the
+  trailer at once**, and a pre-entry safety checklist (trailer unhitched, wheel-chocked,
+  leveled on stabilization jacks) before any guest enters.
+
+**Two things worth a look before these go further:**
+1. **Trailer size doesn't match across documents.** The cost sheet specs an "8.5×14 enclosed
+   cargo trailer"; the insurance specs and order-of-operations both describe a "14×7
+   **tandem-axle** utility trailer." Could be the same trailer written two ways
+   (length×width vs. width×length) — but "tandem-axle" is new information and changes the
+   tow-vehicle rating needed. Worth confirming which spec is real before it goes into an
+   insurance application.
+2. **Sand grade looks decided.** The cost sheet flagged bulk vs. bagged vs. certified
+   silica-free as open; both the insurance specs and the waiver now assume **certified
+   silica-free play sand** throughout. If that's the real call, it's the ~$2,500+ tier — worth
+   reflecting back into the cost sheet so "base" doesn't understate it.
 
 ## Where things live
 
@@ -82,7 +106,7 @@ passes; it does not change the "faking it" rules above.
 | Facebook ads 30-day test plan | `plans/08_13_26_facebook-ads-30-day-test_plan.md` |
 | Market research | `go_no_go_validation_construction_site_party_trailer_08_07_26.md` |
 | Startup cost estimate (3 scenarios) | `plans/09_05_26_startup_cost_estimates` (+ `.html` render) |
-| Business/legal groundwork (insurance, waiver, launch sequence) | `biz_docs/` — files created 09/10/26, content pending |
+| Formation sequence, insurance specs, liability waiver | `biz_docs/` — see *Planning & launch prep* above |
 | Lead reply templates | `templates/lead-reply-emails.md` |
 | Trailer concept renders (AI-generated) | `imagery/`, converted to WebP in `site/assets/` |
 | Instagram-sized ad creative (6 renders × 3 aspect ratios = 18) | `imagery/instagram/` (+ its own `README.md`; not yet committed) |
