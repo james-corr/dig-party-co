@@ -1,5 +1,5 @@
 ---
-Date last edited: 08_13_26
+Date last edited: 09_10_26
 Date created: 08_11_26
 ---
 
@@ -48,6 +48,30 @@ tear down. Site copy reflects this; do not reintroduce "host included" language.
 `book.html` still points at the `YOUR_FORM_ID` placeholder), create a Meta Pixel. Domain
 registration is deferred by choice (site runs on the `.vercel.app` URL for now). See `README.md`.
 
+## Planning & launch prep (as of 09/10/26)
+
+The demand test itself is unchanged — site still live on the `.vercel.app` URL, still blocked on
+Formspree + Meta Pixel (James only), ads not yet running. Alongside it, planning for **what a
+real launch would cost and require** has begun. This is contingency work for *if* the test
+passes; it does not change the "faking it" rules above.
+
+- **Startup cost sheet** — `plans/09_05_26_startup_cost_estimates` (plain text) + a styled
+  `.html` render. Three scenarios: **~$11.3k lean / ~$18.1k base / ~$27.1k comfortable** to be
+  booking-ready, ~$4.8–6.3k/yr fixed after launch, break-even ≈ **36 parties** (about one per
+  weekend across a Mar–Nov season). **Excludes a tow vehicle** — the biggest single unknown
+  ($25–45k used if James doesn't already own one rated for a ~7,000-lb loaded trailer).
+- **Three decisions the sheet flags before it becomes a shareable PDF:** (1) add or drop the
+  tow-vehicle line; (2) sand grade — bulk (~$400, usually crystalline silica) vs. bagged
+  (~$1.2k) vs. certified silica-free ($2.5k+); a kids-in-it-with-a-fan safety call, and a
+  marketing differentiator; (3) insurance is an **estimate, not a quote, and a go/no-go
+  trigger** — if real quotes exceed ~$3,500/yr or carriers refuse the amusement/party-rental
+  class, the plan changes (e.g. drop motorized ride-ons for manual diggers). Highest-value
+  phone call to make before spending anything.
+- **`biz_docs/`** is the home for the business/legal groundwork — `insurance_specs_09_10_26`,
+  `liablity_waiver_draft_09_10_26`, `order_of_operations_09_10_26`. **These three files were
+  created 09/10/26 but are currently empty** — content still to be added, then synthesized
+  into this file.
+
 ## Where things live
 
 | What | Where |
@@ -57,8 +81,12 @@ registration is deferred by choice (site runs on the `.vercel.app` URL for now).
 | Plan & success thresholds | `plans/08_11_26_landing-site-demand-test_plan.md` |
 | Facebook ads 30-day test plan | `plans/08_13_26_facebook-ads-30-day-test_plan.md` |
 | Market research | `go_no_go_validation_construction_site_party_trailer_08_07_26.md` |
+| Startup cost estimate (3 scenarios) | `plans/09_05_26_startup_cost_estimates` (+ `.html` render) |
+| Business/legal groundwork (insurance, waiver, launch sequence) | `biz_docs/` — files created 09/10/26, content pending |
 | Lead reply templates | `templates/lead-reply-emails.md` |
 | Trailer concept renders (AI-generated) | `imagery/`, converted to WebP in `site/assets/` |
+| Instagram-sized ad creative (6 renders × 3 aspect ratios = 18) | `imagery/instagram/` (+ its own `README.md`; not yet committed) |
+| Competitor reference (Mini Builders Play Co. reels) | `example_images/` |
 | Brand mark (hand-drawn vector) | `site/assets/logo-mark.svg` |
 
 ## Imagery note
@@ -68,3 +96,10 @@ watermark. **Both hero images now show synthetic children at a party that never 
 a stronger claim than an empty trailer, and James's explicit call rather than a default.
 Worth knowing if the copy or the claims are ever scrutinised. Swapping in photographs of a
 real setup is the highest-leverage pre-ad improvement. See `README.md` for the placement table.
+
+`imagery/instagram/` holds 18 crops of the same six renders (1:1, 4:5, 9:16) for social/ad use,
+built 08/27/26 — the 9:16 versions are composed frames, not crops. Its `README.md` carries the
+same synthetic-children caveat, which bites harder in a feed (reads as real customer photos)
+than on a concept-art hero. `example_images/` is unrelated: five phone screenshots of Mini
+Builders Play Co.'s viral reels, kept as competitor reference (they're the proof-of-concept
+named in the go/no-go doc).
